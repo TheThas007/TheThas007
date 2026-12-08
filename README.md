@@ -1,8 +1,8 @@
 # 👋 Selvanantham Thasmilan
 
-Web Developer, Ethical Hacker & Graphic Designer at **Aevonix** — crafting secure, scalable, and visually compelling digital experiences. Explore my work at [thasz.netlify.app](https://thasz.netlify.app/).
+Web Developer, Ethical Hacker & Graphic Designer at **Aevonix** — crafting secure, scalable, and visually compelling digital experiences. Explore my work at [THASZ.DEV](https://www.thasz.dev/).
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-THASZ.NETLIFY.APP-EF4444?style=for-the-badge&logo=vercel&logoColor=white)](https://thasz.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-THASZ.DEV-EF4444?style=for-the-badge&logo=vercel&logoColor=white)](https://www.thasz.dev/)
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT%20ME-F59E0B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thethas007@gmail.com)
 [![GitHub Followers](https://img.shields.io/github/followers/TheThas007?label=FOLLOWERS&style=for-the-badge&color=18181B&logo=github&logoColor=white)](https://github.com/TheThas007?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/TheThas007?affiliations=OWNER&style=for-the-badge&color=22C55E&logo=github&logoColor=white)](https://github.com/TheThas007?tab=repositories)
@@ -28,7 +28,7 @@ Web Developer, Ethical Hacker & Graphic Designer at **Aevonix** — crafting sec
 | Project | Description | Link |
 | :--- | :--- | :--- |
 | **GravityKit** | Curated AI software development framework, specialized agent roster, and premium frontend design & animation skills. | [View Repo →](https://github.com/TheThas007/GravityKit) |
-| **Personal Portfolio** | Interactive web portfolio showcasing full-stack development, cybersecurity, and graphic design work. | [Visit Site →](https://thasz.netlify.app/) |
+| **Personal Portfolio** | Interactive web portfolio showcasing full-stack development, cybersecurity, and graphic design work. | [Visit Site →](https://www.thasz.dev/) |
 | **Aevonix** | Building modern, secure, and scalable digital products and web applications. | [Get in Touch →](mailto:thethas007@gmail.com) |
 
 ---
